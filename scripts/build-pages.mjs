@@ -229,11 +229,6 @@ function homeMain(lang) {
         <h2>${t(copy.stepsTitle)}</h2>
         ${stepCards(copy.steps)}
       </div>
-    </section>
-    <section>
-      <div class="wrap">
-        <p class="muted">${t(copy.reviews)}</p>
-      </div>
     </section>`;
 }
 

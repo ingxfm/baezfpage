@@ -25,7 +25,7 @@ export const translations = {
       lead: "Shipping should be faster, and a failure should not take the product down.",
       help: "We help engineering teams ship changes with less waiting, less downtime, and a recovery plan they have already tried.",
       world: "We cover the whole world, because we have people in the Americas, Europe and East Asia.",
-      worked: "People on the team have worked at Avalanche, bitFlyer, Casa, BuySell Technologies, Eaton, IBM, and Kyndryl.",
+      worked: "Work we have done before: CI/CD pipeline setup, migrations, observability, and incident response.",
       problemsTitle: "Three problems we keep seeing",
       problems: [
         {
@@ -62,7 +62,6 @@ export const translations = {
         "You show us where it hurts: slow changes, a recovery that depends on one person, or a rebuild nobody has timed.",
         "We name the smallest change that makes shipping faster and recovery automatic.",
       ],
-      reviews: "We do not have reviews yet.",
     },
     services: {
       title: "What we do",
@@ -98,7 +97,7 @@ export const translations = {
       companyYears: "BaezF has more than 15 years of experience.",
       freddyName: "Freddy Báez",
       freddyRole: "He leads BaezF. He is a DevOps engineer.",
-      freddyPlaces: "Has worked at Eaton, IBM, and Kyndryl. Earlier work included quality checks on an industrial project in the Dominican Republic.",
+      freddyPlaces: "Earlier work included quality checks on an industrial project in the Dominican Republic.",
       freddyResults: [
         "On an electric-vehicle charger, cut defects that escaped testing from about 20% to about 10%.",
         "Put tests on the path to production, and cut repeat testing work by about 20%.",
@@ -109,7 +108,6 @@ export const translations = {
       secondName: "Fidel Báez",
       secondParagraphs: [
         "The more experienced DevOps engineer.",
-        "He has worked at Avalanche, bitFlyer, Casa, BuySell Technologies, Fujimaki Group, the Japan International Cooperation Agency, and Xerox.",
       ],
       secondResults: [
         "Cut a monitoring bill from $3 million to $700,000 over a three-year contract. The alerts got quieter, not only cheaper.",
@@ -123,7 +121,7 @@ export const translations = {
       whereTitle: "Where we are",
       world: "We cover the whole world, because we have people in the Americas, Europe and East Asia.",
       calls: "We speak English, Spanish, or Japanese on calls.",
-      hiring: "If you are hiring, this page is the short version. The companies named here are places people on the team have worked. They are not all clients of BaezF.",
+      hiring: "If you are hiring, this page is the short version.",
     },
     blog: {
       title: "Blog",
@@ -177,7 +175,7 @@ export const translations = {
       lead: "Los cambios deberían llegar más rápido, y un fallo no debería tumbar el producto.",
       help: "Ayudamos a equipos de ingeniería a publicar cambios con menos espera, menos caídas y un plan de recuperación que ya probaron.",
       world: "Cubrimos el mundo entero, porque tenemos personas en América, Europa y Asia Oriental.",
-      worked: "Personas del equipo han trabajado en Avalanche, bitFlyer, Casa, BuySell Technologies, Eaton, IBM y Kyndryl.",
+      worked: "Trabajo que ya hicimos: preparación de pipelines de CI/CD, migraciones, observabilidad y respuesta a incidentes.",
       problemsTitle: "Tres problemas que vemos una y otra vez",
       problems: [
         {
@@ -214,7 +212,6 @@ export const translations = {
         "Nos muestra dónde duele: cambios lentos, una recuperación que depende de una persona, o una reconstrucción que nadie ha medido.",
         "Decimos el cambio más pequeño que hace la publicación más rápida y la recuperación automática.",
       ],
-      reviews: "Todavía no tenemos reseñas.",
     },
     services: {
       title: "Qué hacemos",
@@ -250,7 +247,7 @@ export const translations = {
       companyYears: "BaezF tiene más de 15 años de experiencia.",
       freddyName: "Freddy Báez",
       freddyRole: "Dirige BaezF. Es ingeniero de DevOps.",
-      freddyPlaces: "Ha trabajado en Eaton, IBM y Kyndryl. Antes hubo controles de calidad en un proyecto industrial en República Dominicana.",
+      freddyPlaces: "Antes hubo controles de calidad en un proyecto industrial en República Dominicana.",
       freddyResults: [
         "En un cargador de autos eléctricos, los defectos que se escapaban de las pruebas bajaron de cerca del 20% a cerca del 10%.",
         "Las pruebas quedaron en el camino de publicación, y el trabajo de repetirlas bajó cerca de un 20%.",
@@ -261,7 +258,6 @@ export const translations = {
       secondName: "Fidel",
       secondParagraphs: [
         "El ingeniero de DevOps con más experiencia.",
-        "Ha trabajado en Avalanche, bitFlyer, Casa, BuySell Technologies, Fujimaki Group, la Agencia de Cooperación Internacional de Japón y Xerox.",
       ],
       secondResults: [
         "Bajó una factura de monitoreo de 3 millones a 700.000 dólares en un contrato de tres años. Las alertas quedaron más quietas, no solo más baratas.",
@@ -275,7 +271,7 @@ export const translations = {
       whereTitle: "Dónde estamos",
       world: "Cubrimos el mundo entero, porque tenemos personas en América, Europa y Asia Oriental.",
       calls: "En las llamadas hablamos inglés, español o japonés.",
-      hiring: "Si está contratando, esta página es la versión corta. Las empresas que nombramos son lugares donde ha trabajado gente del equipo. No todas son clientes de BaezF.",
+      hiring: "Si está contratando, esta página es la versión corta.",
     },
     blog: {
       title: "Blog",
@@ -329,7 +325,7 @@ export const translations = {
       lead: "Изменения должны доходить до пользователей быстрее, и сбой не должен останавливать продукт.",
       help: "Мы помогаем командам выпускать изменения с меньшим ожиданием, с меньшим простоем и с планом восстановления, который они уже проверили.",
       world: "Мы охватываем весь мир, потому что наши люди есть в Америке, Европе и Восточной Азии.",
-      worked: "Люди из команды работали в Avalanche, bitFlyer, Casa, BuySell Technologies, Eaton, IBM и Kyndryl.",
+      worked: "Работа, которую мы уже делали: настройка пайплайнов CI/CD, миграции, наблюдаемость и реакция на инциденты.",
       problemsTitle: "Три проблемы, которые мы видим снова и снова",
       problems: [
         {
@@ -366,7 +362,6 @@ export const translations = {
         "Покажите, где болит: медленные изменения, восстановление, которое зависит от одного человека, или пересборка, время которой никто не мерил.",
         "Мы назовём самое маленькое изменение, после которого выпуск идёт быстрее, а восстановление происходит само.",
       ],
-      reviews: "Отзывов у нас пока нет.",
     },
     services: {
       title: "Что мы делаем",
@@ -402,7 +397,7 @@ export const translations = {
       companyYears: "У BaezF больше 15 лет опыта.",
       freddyName: "Freddy Báez",
       freddyRole: "Руководит BaezF. Инженер по DevOps.",
-      freddyPlaces: "Работал в Eaton, IBM и Kyndryl. Раньше были проверки качества на промышленном проекте в Доминиканской Республике.",
+      freddyPlaces: "Раньше были проверки качества на промышленном проекте в Доминиканской Республике.",
       freddyResults: [
         "На зарядке для электромобилей доля дефектов, уходивших мимо тестов, снизилась примерно с 20% до 10%.",
         "Тесты стоят на пути выпуска, а повторная проверка стала примерно на 20% меньше.",
@@ -413,7 +408,6 @@ export const translations = {
       secondName: "Fidel",
       secondParagraphs: [
         "Более опытный инженер по DevOps.",
-        "Работал в Avalanche, bitFlyer, Casa, BuySell Technologies, Fujimaki Group, Японском агентстве международного сотрудничества и Xerox.",
       ],
       secondResults: [
         "Счёт за наблюдение за системой снизился с 3 миллионов до 700 тысяч долларов за три года контракта. Оповещения стали тише, а не только дешевле.",
@@ -427,7 +421,7 @@ export const translations = {
       whereTitle: "Где мы",
       world: "Мы охватываем весь мир, потому что наши люди есть в Америке, Европе и Восточной Азии.",
       calls: "На звонках мы говорим по-английски, по-испански или по-японски.",
-      hiring: "Если вы нанимаете людей, эта страница — короткая версия. Названные компании — это места, где работали люди команды. Не все они клиенты BaezF.",
+      hiring: "Если вы нанимаете людей, эта страница — короткая версия.",
     },
     blog: {
       title: "Блог",
@@ -481,7 +475,7 @@ export const translations = {
       lead: "変更は、もっと速くユーザーに届くべきです。障害が起きても、製品が止まってはいけません。",
       help: "待ち時間を減らし、停止を減らし、すでに試した復旧の手順を持てるようにします。",
       world: "アメリカ、ヨーロッパ、東アジアに人がいるので、世界中をカバーしています。",
-      worked: "チームの人は、Avalanche、bitFlyer、Casa、BuySell Technologies、Eaton、IBM、Kyndryl で働いたことがあります。",
+      worked: "これまでにやった仕事: CI/CD パイプラインの準備、移行、可観測性、インシデント対応。",
       problemsTitle: "何度も見る、3つの問題",
       problems: [
         {
@@ -518,7 +512,6 @@ export const translations = {
         "どこが痛いかを見せてください。変更が遅い、復旧が一人に依存している、作り直しの時間を誰も計っていない、のどれかです。",
         "変更を出すのを速くし、復旧が自動で進む、いちばん小さい変更を伝えます。",
       ],
-      reviews: "まだレビューはありません。",
     },
     services: {
       title: "すること",
@@ -554,7 +547,7 @@ export const translations = {
       companyYears: "BaezF には15年以上の経験があります。",
       freddyName: "Freddy Báez",
       freddyRole: "BaezF を率いる DevOps エンジニアです。",
-      freddyPlaces: "Eaton、IBM、Kyndryl で働きました。それより前に、ドミニカ共和国の産業プロジェクトで品質確認をしました。",
+      freddyPlaces: "それより前に、ドミニカ共和国の産業プロジェクトで品質確認をしました。",
       freddyResults: [
         "電気自動車の充電器で、テストをすり抜けた欠陥を、およそ20%から10%に下げました。",
         "テストをリリースの手順に入れ、同じテストの繰り返しをおよそ20%減らしました。",
@@ -565,7 +558,6 @@ export const translations = {
       secondName: "Fidel",
       secondParagraphs: [
         "より経験のある DevOps エンジニアです。",
-        "Avalanche、bitFlyer、Casa、BuySell Technologies、Fujimaki Group、国際協力機構、Xerox で働いてきました。",
       ],
       secondResults: [
         "3年の契約で、監視の費用を300万ドルから70万ドルに下げました。アラートは安くなっただけでなく、静かになりました。",
@@ -579,7 +571,7 @@ export const translations = {
       whereTitle: "いる場所",
       world: "アメリカ、ヨーロッパ、東アジアに人がいるので、世界中をカバーしています。",
       calls: "通話は英語、スペイン語、日本語です。",
-      hiring: "採用する方へ。このページが短い経歴です。ここに書いた会社は、チームの人が働いた場所です。すべてが BaezF の顧客というわけではありません。",
+      hiring: "採用する方へ。このページが短い経歴です。",
     },
     blog: {
       title: "ブログ",

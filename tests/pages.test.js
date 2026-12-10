@@ -143,15 +143,16 @@ test("booking links all equal site.config.json", () => {
 test("English home says who we are and where people have worked", () => {
   const home = readPage("index.html");
   assert.match(home, /Hi, we are BaezF\./);
-  assert.match(home, /People on the team have worked at/);
+  assert.match(home, /CI\/CD pipeline setup, migrations, observability, and incident response\./);
   assert.match(home, /What would you like to accomplish\?/);
-  assert.match(home, /We do not have reviews yet\./);
+  assert.doesNotMatch(home, /We do not have reviews yet/);
+  assert.doesNotMatch(home, /People on the team have worked at/);
   const about = readPage("about.html");
   assert.match(about, /Freddy Báez/);
   assert.match(about, /Fidel/);
   assert.match(about, /BaezF has more than 15 years of experience\./);
-  assert.match(about, /Freddy Báez[\s\S]*Has worked at Eaton, IBM, and Kyndryl[\s\S]*Fidel Báez/);
-  assert.match(about, /Fidel Báez[\s\S]*He has worked at Avalanche, bitFlyer, Casa/);
+  assert.match(about, /<ul class="tools">[\s\S]*Kubernetes[\s\S]*AWS[\s\S]*Linux/);
+  assert.doesNotMatch(about, /Eaton|Kyndryl|Avalanche|bitFlyer|BuySell|Fujimaki|Xerox/);
   assert.doesNotMatch(about, /sales/i);
   assert.doesNotMatch(about, /mechatronics/i);
   assert.doesNotMatch(about, /15\+ years with production systems/);
@@ -165,6 +166,11 @@ test("the public folder does not contain FTX", () => {
     if (!textExt.has(path.extname(file))) continue;
     const text = readFileSync(file, "utf8");
     assert.doesNotMatch(text, /FTX/i, `${path.relative(docs, file)} mentions FTX`);
+    assert.doesNotMatch(
+      text,
+      /Avalanche|bitFlyer|BuySell|Eaton|Kyndryl|Fujimaki|Xerox|IBM/,
+      `${path.relative(docs, file)} names a company`,
+    );
   }
 });
 
