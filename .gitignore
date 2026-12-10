@@ -1,0 +1,8 @@
+# Other languages stay on disk. They are not published yet.
+docs/es/
+docs/ru/
+docs/ja/
+
+# CV info
+CV_for_site.txt
+
