@@ -1,6 +1,6 @@
 # BaezF
 
-The public site is the `docs` folder. In GitHub Pages, publish `main` and the folder `/docs`. Do not publish the repository root. `CV_for_site.txt` stays off the site.
+The public site is the `docs` folder. In GitHub Pages, publish `main` and the folder `/docs`. 
 
 The booking link and the price live in `site.config.json`. After a change, rebuild and test:
 
