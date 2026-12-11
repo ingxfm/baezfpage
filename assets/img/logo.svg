@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 660" width="600" height="660">
+  <g fill="currentColor">
+    <path d="M 224 108 H 314 C 350 108, 376 132, 376 166 C 376 189, 364 207, 345 216 C 371 225, 386 247, 386 276 C 386 318, 355 346, 310 346 H 224 V 290 H 244 V 326 H 310 C 343 326, 366 306, 366 276 C 366 247, 344 228, 312 228 H 298 V 208 H 310 C 338 208, 356 191, 356 167 C 356 143, 338 128, 312 128 H 244 V 152 H 224 Z" />
+    <path d="M 184 152 H 322 V 172 H 204 V 218 H 284 V 238 H 204 V 304 H 184 Z" />
+    <text x="295" y="490" font-family="'Inter', sans-serif" font-size="146" font-weight="600" letter-spacing="-2" text-anchor="middle">baezf</text>
+    <text x="298" y="555" font-family="'Inter', sans-serif" font-size="38" font-weight="600" letter-spacing="14" text-anchor="middle">AGENCY</text>
+  </g>
+</svg>

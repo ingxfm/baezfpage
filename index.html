@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <!-- PREVENTS DARK MODE BLINK -->
+    <script>
+        (function () {
+            const stored = localStorage.getItem("theme");
+            const prefersDark = window.matchMedia("(prefers-color-scheme: dark)").matches;
+            if (stored === "dark" || (!stored && prefersDark)) {
+                document.documentElement.setAttribute("data-theme", "dark");
+            } else {
+                document.documentElement.setAttribute("data-theme", "light");
+            }
+        })();
+    </script>
+    <title>baezf agency · We industrialize how software gets built, tested, and shipped</title>
+    <meta name="description"
+        content="DevOps automation and quality gates for human and AI-assisted workflows. baezf helps fast-moving teams ship internal tools without breaking.">
+    <link rel="stylesheet" href="/assets/css/site.css">
+    <script src="/assets/js/site.js" defer></script>
+    <script src="/assets/js/i18n.js" defer></script>
+</head>
+
+<body>
+
+    <header class="site-header">
+        <div class="wrap top-bar">
+            <a class="logo" href="/index.html" aria-label="baezf agency home">
+                <img src="/assets/img/logo.svg" alt="baezf agency" width="auto" height="88">
+            </a>
+
+            <div class="utility-menu">
+                <!-- Circular Theme Toggle -->
+                <button class="theme-toggle" type="button" aria-label="Toggle theme">
+                    <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                        stroke-linecap="round" stroke-linejoin="round">
+                        <circle cx="12" cy="12" r="5"></circle>
+                        <line x1="12" y1="1" x2="12" y2="3"></line>
+                        <line x1="12" y1="21" x2="12" y2="23"></line>
+                        <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+                        <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+                        <line x1="1" y1="12" x2="3" y2="12"></line>
+                        <line x1="21" y1="12" x2="23" y2="12"></line>
+                        <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+                        <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+                    </svg>
+                    <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                        stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+                    </svg>
+                </button>
+
+                <!-- Toggle Language Switch -->
+                <div class="lang" role="group" aria-label="Language">
+                    <button type="button" data-lang="en" aria-pressed="true">EN</button>
+                    <button type="button" data-lang="es" aria-pressed="false">ES</button>
+                    <button type="button" data-lang="ja" aria-pressed="false">JA</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="wrap nav-bar">
+            <button class="menu-toggle" aria-expanded="false" aria-controls="menu">Menu</button>
+            <nav class="menu" id="menu" aria-label="Main">
+                <ul>
+                    <li><a href="/index.html" aria-current="page" data-i18n="nav.home">Home</a></li>
+                    <li><a href="/services.html" data-i18n="nav.services">Services</a></li>
+                    <li><a href="/team.html" data-i18n="nav.team">Team</a></li>
+                    <li><a href="/blog/index.html" data-i18n="nav.blog">Blog</a></li>
+                </ul>
+            </nav>
+            <a href="/book.html" class="button-57 is-accent nav-book-btn" role="button">
+                <span class="text" data-i18n="nav.book">Book a call</span>
+                <span>Let's talk →</span>
+            </a>
+        </div>
+    </header>
+
+    <main id="content">
+        <!-- 1. Hero -->
+        <section class="hero">
+            <div class="wrap">
+                <p class="eyebrow" data-i18n="home.eyebrow">DevOps · software factories · AI-assisted delivery</p>
+                <h1 data-i18n="home.title">We industrialize how software gets built, tested, and shipped.</h1>
+                <p class="lead" data-i18n="home.lead">DevOps automation and quality gates for human and AI-assisted
+                    workflows. We help fast-moving teams that are replacing SaaS with internal tools ship without
+                    breaking.</p>
+                <p style="display: flex; gap: 1.5rem; flex-wrap: wrap; margin-top: 3rem;">
+                    <a href="/book.html" class="button-57 is-accent" role="button">
+                        <span class="text" data-i18n="home.cta">Book a call</span>
+                        <span>Let's talk →</span>
+                    </a>
+                    <a href="/services.html" class="button-57" role="button">
+                        <span class="text" data-i18n="home.cta2">See services</span>
+                        <span>View details →</span>
+                    </a>
+                </p>
+            </div>
+        </section>
+
+        <!-- 2. The Problem -->
+        <section class="band">
+            <div class="wrap">
+                <p class="eyebrow" data-i18n="home.problemsEyebrow">The problem</p>
+                <h2 data-i18n="home.problemsTitle">AI made writing code faster. It did not make shipping it safe.</h2>
+                <ol class="cards is-3">
+                    <li>
+                        <h3 data-i18n="home.problems.0.title">Changes still wait on people</h3>
+                        <p data-i18n="home.problems.0.body">The path to production changes every time.</p>
+                    </li>
+                    <li>
+                        <h3 data-i18n="home.problems.1.title">AI-assisted work has no guardrails</h3>
+                        <p data-i18n="home.problems.1.body">Without automated quality gates, volume is risk.</p>
+                    </li>
+                    <li>
+                        <h3 data-i18n="home.problems.2.title">Nobody has timed recovery</h3>
+                        <p data-i18n="home.problems.2.body">That number is a guess, not a plan.</p>
+                    </li>
+                </ol>
+            </div>
+        </section>
+
+        <!-- 3. What we do -->
+        <section>
+            <div class="wrap">
+                <p class="eyebrow" data-i18n="home.offersEyebrow">What we do</p>
+                <h2 data-i18n="home.offersTitle">A software factory, on purpose.</h2>
+                <ol class="cards is-3">
+                    <li>
+                        <h3 data-i18n="home.offers.0.title">Repeatable path to production</h3>
+                        <p data-i18n="home.offers.0.body">One pipeline. Same steps, every time.</p>
+                    </li>
+                    <li>
+                        <h3 data-i18n="home.offers.1.title">Quality gates for AI</h3>
+                        <p data-i18n="home.offers.1.body">Agents propose. Gates decide.</p>
+                    </li>
+                    <li>
+                        <h3 data-i18n="home.offers.2.title">Recovery you have timed</h3>
+                        <p data-i18n="home.offers.2.body">Rebuild from files with a clock running.</p>
+                    </li>
+                </ol>
+            </div>
+        </section>
+
+        <!-- 4. Engagement Model -->
+        <section class="band">
+            <div class="wrap">
+                <p class="eyebrow" data-i18n="home.howItWorksEyebrow">Engagement model</p>
+                <h2 data-i18n="home.howItWorksTitle">No body-shop. No open-ended retainers.</h2>
+                <p class="lead" data-i18n="home.howItWorksLead">We are a two-person senior team. We do not sell hours or
+                    throw juniors at your backlog. We enter in one of two ways:</p>
+
+                <ol class="cards">
+                    <li>
+                        <h3 data-i18n="home.howItWorks.0.title">Fixed-scope factory build</h3>
+                        <p data-i18n="home.howItWorks.0.body">We audit your current path to production, design the
+                            software factory, and build it. Fixed price, fixed timeline.</p>
+                    </li>
+                    <li>
+                        <h3 data-i18n="home.howItWorks.1.title">Embedded senior sprint</h3>
+                        <p data-i18n="home.howItWorks.1.body">You need a specific bottleneck removed — an AI agent
+                            harness, a disaster recovery test, a migration — and you need it done by someone who has
+                            done it before.</p>
+                    </li>
+                </ol>
+            </div>
+        </section>
+
+        <!-- 5. Quantified Proof -->
+        <section>
+            <div class="wrap">
+                <h2 data-i18n="home.proofTitle">Results we have measured.</h2>
+                <ul class="cards is-3" style="grid-template-columns: repeat(2, 1fr);">
+                    <li>
+                        <h3 class="proof-metric" data-i18n="home.proof.0.metric">4 hours → 12 minutes</h3>
+                        <p data-i18n="home.proof.0.label">Deployment time. AI-assisted changes run through the same
+                            automated quality gates as human code.</p>
+                    </li>
+                    <li>
+                        <h3 class="proof-metric" data-i18n="home.proof.1.metric">&lt; 15 minutes</h3>
+                        <p data-i18n="home.proof.1.label">Tested disaster recovery. Not an estimate. A clock was
+                            running.</p>
+                    </li>
+                    <li>
+                        <h3 class="proof-metric" data-i18n="home.proof.2.metric">$3M → $700K</h3>
+                        <p data-i18n="home.proof.2.label">Monitoring bill cut over a three-year contract. Fewer alerts,
+                            not just cheaper ones.</p>
+                    </li>
+                    <li>
+                        <h3 class="proof-metric" data-i18n="home.proof.3.metric">−40%</h3>
+                        <p data-i18n="home.proof.3.label">Cloud bill and incident repair time.</p>
+                    </li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- 6. Quote -->
+        <section class="band">
+            <div class="wrap">
+                <blockquote>
+                    <p class="lead" data-i18n="home.quote">“A factory minimizes human variability and maximizes output.”
+                    </p>
+                    <footer class="muted" data-i18n="home.quoteSource">— Zach Lloyd</footer>
+                </blockquote>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="wrap">
+            <p><span data-i18n="footer.tagline">baezf agency — DevOps automation and quality gates.</span></p>
+            <p data-i18n="footer.rights">© baezf agency</p>
+        </div>
+    </footer>
+</body>
+
+</html>

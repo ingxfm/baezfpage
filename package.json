@@ -1,9 +1,19 @@
 {
-  "name": "baezf-site",
+  "name": "baezfpage",
   "private": true,
+  "version": "1.0.0",
   "type": "module",
+  "description": "baezf agency — static site. HTML, CSS, a little JS. No build step.",
   "scripts": {
-    "build": "node scripts/build-pages.mjs",
-    "test": "node --test"
+    "dev": "npx --yes serve . -l 4173 --no-clipboard",
+    "dev:reload": "npx --yes live-server . --port=4173 --no-browser --watch=index.html,services.html,case-studies.html,team.html,book.html,blog,case-studies,assets,translations",
+    "dev:node": "node tests/serve.mjs",
+    "preview": "npx --yes serve . -l 4174 --no-clipboard",
+    "test": "node tests/smoke.mjs",
+    "check": "npm run test",
+    "clean": "node -e \"console.log('nothing to clean — no build step')\""
+  },
+  "engines": {
+    "node": ">=18"
   }
 }

@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <!-- PREVENTS DARK MODE BLINK -->
+    <script>
+        (function () {
+            const stored = localStorage.getItem("theme");
+            const prefersDark = window.matchMedia("(prefers-color-scheme: dark)").matches;
+            if (stored === "dark" || (!stored && prefersDark)) {
+                document.documentElement.setAttribute("data-theme", "dark");
+            } else {
+                document.documentElement.setAttribute("data-theme", "light");
+            }
+        })();
+    </script>
+    <title>Blog · baezf agency</title>
+    <meta name="description" content="Notes on software factories, quality gates for AI, and timed recovery.">
+    <link rel="stylesheet" href="/assets/css/site.css">
+    <script src="/assets/js/site.js" defer></script>
+    <script src="/assets/js/i18n.js" defer></script>
+</head>
+
+<body>
+    <header class="site-header">
+        <div class="wrap top-bar">
+            <a class="logo" href="/index.html" aria-label="baezf agency home">
+                <img src="/assets/img/logo.svg" alt="baezf agency" width="auto" height="88">
+            </a>
+
+            <div class="utility-menu">
+                <!-- Circular Theme Toggle -->
+                <button class="theme-toggle" type="button" aria-label="Toggle theme">
+                    <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                        stroke-linecap="round" stroke-linejoin="round">
+                        <circle cx="12" cy="12" r="5"></circle>
+                        <line x1="12" y1="1" x2="12" y2="3"></line>
+                        <line x1="12" y1="21" x2="12" y2="23"></line>
+                        <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+                        <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+                        <line x1="1" y1="12" x2="3" y2="12"></line>
+                        <line x1="21" y1="12" x2="23" y2="12"></line>
+                        <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+                        <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+                    </svg>
+                    <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                        stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+                    </svg>
+                </button>
+
+                <!-- Toggle Language Switch -->
+                <div class="lang" role="group" aria-label="Language">
+                    <button type="button" data-lang="en" aria-pressed="true">EN</button>
+                    <button type="button" data-lang="es" aria-pressed="false">ES</button>
+                    <button type="button" data-lang="ja" aria-pressed="false">JA</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="wrap nav-bar">
+            <button class="menu-toggle" aria-expanded="false" aria-controls="menu">Menu</button>
+            <nav class="menu" id="menu" aria-label="Main">
+                <ul>
+                    <li><a href="/index.html" aria-current="page" data-i18n="nav.home">Home</a></li>
+                    <li><a href="/services.html" data-i18n="nav.services">Services</a></li>
+                    <li><a href="/team.html" data-i18n="nav.team">Team</a></li>
+                    <li><a href="/blog/index.html" data-i18n="nav.blog">Blog</a></li>
+
+                </ul>
+            </nav>
+            <a href="/book.html" class="button-57 is-accent nav-book-btn" role="button">
+                <span class="text" data-i18n="nav.book">Book a call</span>
+                <span>Let's talk →</span>
+            </a>
+        </div>
+    </header>
+
+    <main id="content">
+        <section class="hero">
+            <div class="wrap">
+                <p class="eyebrow" data-i18n="blog.eyebrow">💡</p>
+                <h1 data-i18n="blog.title">Notes from the frontlines.</h1>
+                <p class="lead" data-i18n="blog.empty">Thoughts on software factories, quality gates for AI, and timed
+                    recovery.
+                </p>
+            </div>
+        </section>
+
+        <section>
+            <div class="wrap">
+                <ol class="cards">
+                    <!-- Case Study Placeholder -->
+                    <li>
+                        <p class="muted">Case Study · 2026</p>
+                        <h3><a href="/blog/posts/001-internal-tooling.html">An internal tool replaces a SaaS
+                                subscription</a>
+                        </h3>
+                        <p class="muted">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor
+                            incididunt ut labore et dolore magna aliqua.</p>
+                        <p><a href="/blog/posts/001-internal-tooling.html">Read case study</a></p>
+                    </li>
+                </ol>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="wrap">
+            <p><span data-i18n="footer.tagline">baezf agency.</span></p>
+            <p data-i18n="footer.rights">© baezf agency</p>
+        </div>
+    </footer>
+</body>
+
+</html>

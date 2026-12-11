@@ -1,0 +1,157 @@
+{
+  "nav": {
+    "home": "Home",
+    "services": "Services",
+    "team": "Team",
+    "blog": "Blog",
+    "book": "Book a call"
+  },
+  "footer": {
+    "tagline": "baezf agency — DevOps automation and quality gates for human and AI-assisted workflows.",
+    "rights": "© baezf agency"
+  },
+  "home": {
+    "eyebrow": "DevOps · software factories · AI-assisted delivery",
+    "title": "We industrialize how software gets built, tested, and shipped.",
+    "lead": "DevOps automation and quality gates for human and AI-assisted workflows. We help fast-moving teams that are replacing SaaS with internal tools ship without breaking.",
+    "cta": "Book a call",
+    "cta2": "See services",
+    "problemsEyebrow": "The problem",
+    "problemsTitle": "AI made writing code faster. It did not make shipping it safe.",
+    "problems": [
+      {
+        "title": "Changes still wait on people",
+        "body": "The path to production changes every time. AI writes more code, but a human still has to walk it through a different door each week."
+      },
+      {
+        "title": "AI-assisted work has no guardrails",
+        "body": "Agents and assistants produce volume. Without automated quality gates, that volume is risk, not velocity."
+      },
+      {
+        "title": "Nobody has timed recovery",
+        "body": "If the servers die, the team would rebuild by hand. That number is a guess, not a plan."
+      }
+    ],
+    "offersEyebrow": "What we do",
+    "offersTitle": "A software factory, on purpose.",
+    "offers": [
+      {
+        "title": "Repeatable path to production",
+        "body": "One pipeline from code change to users. Quality checks run on it. Same steps, every time, for humans and agents."
+      },
+      {
+        "title": "Quality gates for AI",
+        "body": "Agents can propose. Gates decide. We put tests, policy, and review on the path so AI output meets the bar before users see it."
+      },
+      {
+        "title": "Recovery you have timed",
+        "body": "Servers, config, and backups in Git and Terraform. We rebuild from files with a clock running, so you know the number."
+      }
+    ],
+    "quote": "\u201cA factory minimizes human variability and maximizes output, with controls that ensure security and compliance.\u201d",
+    "quoteSource": "— Zach Lloyd, The guide to software factories"
+  },
+  "services": {
+    "eyebrow": "OUR APPROACH",
+    "title": "Many outcomes. One factory.",
+    "lead": "We do not sell hours. We build the automation that turns code — written by a person or an agent — into a shipped, measured, recoverable product.",
+    "items": [
+      {
+        "title": "A path to production the team can run again",
+        "body": "We set up the steps from a code change to a running product: CI, tests, quality gates, deploy. Same steps every time, for humans and AI agents. When your tools change, the path changes with them.",
+        "done": "Done means an engineer ships without waiting for a specialist to do it by hand. The team sees what failed."
+      },
+      {
+        "title": "A system that stays up when a machine dies",
+        "body": "More than one copy of the service, in Kubernetes. If one dies, another takes traffic. A person is not the restart button.",
+        "done": "Done means you can turn one machine off and the product stays up."
+      },
+      {
+        "title": "A full rebuild you have already timed",
+        "body": "Servers, settings, and backups live in files: Docker, Terraform, Ansible, Git. We rebuild from those files with a clock running. A backup you have never restored is a hope.",
+        "done": "Done means you know how long a rebuild takes, because you have done it."
+      },
+      {
+        "title": "Quality gates for AI-assisted work",
+        "body": "Agents propose changes. Gates verify them. Tests, policy checks, and review run on the same path as human changes. AI output meets the bar before users see it.",
+        "done": "Done means an agent can open a change and the gate — not a meeting — decides if it ships."
+      },
+      {
+        "title": "Observability that pays for itself",
+        "body": "Alerts that fire on what matters. Dashboards the team actually reads. We have cut monitoring bills by 75% without losing signal.",
+        "done": "Done means the on-call rotation gets quieter and cheaper."
+      },
+      {
+        "title": "Internal tooling, not more SaaS",
+        "body": "You are replacing SaaS with tools you own. We build the deploy, the backups, and the recovery so those tools survive contact with production.",
+        "done": "Done means your internal tool has the same reliability as the SaaS it replaced."
+      }
+    ]
+  },
+  "team": {
+    "eyebrow": "OUR STORY",
+    "title": "Two people. Fifteen years.",
+    "lead": "baezf is a small DevOps agency. We have worked in the Americas, Europe, and East Asia.",
+    "members": [
+      {
+        "role": "Founder · DevOps engineer",
+        "name": "Freddy Báez",
+        "bio": "Leads baezf. Earlier work included quality checks on an industrial project in the Dominican Republic.",
+        "facts": [
+          "Cut escaped defects on an EV charger from ~20% to ~10%.",
+          "Put tests on the path to production; cut repeat testing by ~20%.",
+          "Closed 81% of the day\u2019s support incidents and scripted the common ones.",
+          "Cut incident repair time by ~10%."
+        ],
+        "languages": "Spanish, English. ISTQB, AWS, Azure, Terraform."
+      },
+      {
+        "role": "DevOps engineer",
+        "name": "Fidel Báez",
+        "bio": "The more experienced DevOps engineer.",
+        "facts": [
+          "Cut a monitoring bill from $3M to $700K over three years.",
+          "Cut a cloud bill by 40% and incident repair time by 40%.",
+          "Took recovery from an estimated month to under four hours.",
+          "Cut a yearly infrastructure bill from ¥50M to ¥16M."
+        ],
+        "languages": "English, Spanish, Japanese. AWS, Google Cloud, Azure, Terraform, Kubernetes."
+      }
+    ],
+    "toolsTitle": "Tools we use",
+    "toolsNote": "The tool follows the job. If you already run something else, we start there."
+  },
+  "blog": {
+    "eyebrow": "💡",
+    "title": "Notes from the frontlines.",
+    "empty": "No posts yet. We will write about software factories, quality gates for AI, and recovery you have already timed.",
+    "back": "Back to blog",
+    "posts": [
+      {
+        "title": "An internal tool replaces a SaaS subscription",
+        "date": "2026-01-01",
+        "excerpt": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+        "url": "/blog/posts/en/internal-tooling.html"
+      }
+    ]
+  },
+  "book": {
+    "eyebrow": "Book a call",
+    "title": "Tell us what you are shipping.",
+    "lead": "One form. We reply within one business day. No sales sequence.",
+    "name": "Your name",
+    "email": "Work email",
+    "company": "Company",
+    "goal": "What do you want to accomplish?",
+    "goals": [
+      "Ship changes faster, with quality gates",
+      "Put guardrails on AI-assisted development",
+      "Time a full rebuild and recovery",
+      "Replace a SaaS subscription with an internal tool",
+      "Something else"
+    ],
+    "message": "Anything else",
+    "submit": "Send",
+    "note": "If you prefer a scheduled call, use Cal.com: cal.com/f-b-lh1hhq/45min"
+  }
+}

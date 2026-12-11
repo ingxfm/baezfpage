@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <!-- PREVENTS DARK MODE BLINK -->
+    <script>
+        (function () {
+            const stored = localStorage.getItem("theme");
+            const prefersDark = window.matchMedia("(prefers-color-scheme: dark)").matches;
+            if (stored === "dark" || (!stored && prefersDark)) {
+                document.documentElement.setAttribute("data-theme", "dark");
+            } else {
+                document.documentElement.setAttribute("data-theme", "light");
+            }
+        })();
+    </script>
+    <title>Book a call · baezf agency</title>
+    <meta name="description" content="Tell us what you are shipping. One form. We reply within one business day.">
+    <link rel="stylesheet" href="/assets/css/site.css">
+    <script src="/assets/js/site.js" defer></script>
+    <script src="/assets/js/i18n.js" defer></script>
+</head>
+
+<body>
+    <header class="site-header">
+        <div class="wrap top-bar">
+            <a class="logo" href="/index.html" aria-label="baezf agency home">
+                <img src="/assets/img/logo.svg" alt="baezf agency" width="auto" height="88">
+            </a>
+
+            <div class="utility-menu">
+                <!-- Circular Theme Toggle -->
+                <button class="theme-toggle" type="button" aria-label="Toggle theme">
+                    <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                        stroke-linecap="round" stroke-linejoin="round">
+                        <circle cx="12" cy="12" r="5"></circle>
+                        <line x1="12" y1="1" x2="12" y2="3"></line>
+                        <line x1="12" y1="21" x2="12" y2="23"></line>
+                        <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+                        <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+                        <line x1="1" y1="12" x2="3" y2="12"></line>
+                        <line x1="21" y1="12" x2="23" y2="12"></line>
+                        <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+                        <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+                    </svg>
+                    <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                        stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+                    </svg>
+                </button>
+
+                <!-- Toggle Language Switch -->
+                <div class="lang" role="group" aria-label="Language">
+                    <button type="button" data-lang="en" aria-pressed="true">EN</button>
+                    <button type="button" data-lang="es" aria-pressed="false">ES</button>
+                    <button type="button" data-lang="ja" aria-pressed="false">JA</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="wrap nav-bar">
+            <button class="menu-toggle" aria-expanded="false" aria-controls="menu">Menu</button>
+            <nav class="menu" id="menu" aria-label="Main">
+                <ul>
+                    <li><a href="/index.html" aria-current="page" data-i18n="nav.home">Home</a></li>
+                    <li><a href="/services.html" data-i18n="nav.services">Services</a></li>
+                    <li><a href="/team.html" data-i18n="nav.team">Team</a></li>
+                    <li><a href="/blog/index.html" data-i18n="nav.blog">Blog</a></li>
+
+                </ul>
+            </nav>
+            <a href="/book.html" class="button-57 is-accent nav-book-btn" role="button">
+                <span class="text" data-i18n="nav.book">Book a call</span>
+                <span>Let's talk →</span>
+            </a>
+        </div>
+    </header>
+
+    <main id="content">
+        <section class="hero">
+            <div class="wrap">
+                <p class="eyebrow" data-i18n="book.eyebrow">Book a call</p>
+                <h1 data-i18n="book.title">Tell us what you are shipping.</h1>
+                <p class="lead" data-i18n="book.lead">One form. We reply within one business day.</p>
+            </div>
+        </section>
+
+        <section>
+            <div class="wrap">
+                <form class="form" action="/api/contact" method="post">
+                    <label>
+                        <span class="label" data-i18n="book.name">Your name</span>
+                        <input type="text" name="name" required autocomplete="name">
+                    </label>
+                    <label>
+                        <span class="label" data-i18n="book.email">Work email</span>
+                        <input type="email" name="email" required autocomplete="email">
+                    </label>
+                    <label>
+                        <span class="label" data-i18n="book.company">Company</span>
+                        <input type="text" name="company" autocomplete="organization">
+                    </label>
+                    <label>
+                        <span class="label" data-i18n="book.goal">What do you want to accomplish?</span>
+                        <select name="goal">
+                            <option data-i18n="book.goals.0">Ship changes faster, with quality gates</option>
+                            <option data-i18n="book.goals.1">Put guardrails on AI-assisted development</option>
+                            <option data-i18n="book.goals.2">Time a full rebuild and recovery</option>
+                            <option data-i18n="book.goals.3">Replace a SaaS subscription with an internal tool</option>
+                            <option data-i18n="book.goals.4">Something else</option>
+                        </select>
+                    </label>
+                    <label>
+                        <span class="label" data-i18n="book.message">Anything else</span>
+                        <textarea name="message"></textarea>
+                    </label>
+                    <button class="button-57 is-accent" type="submit" role="button">
+                        <span class="text" data-i18n="book.submit">Send</span>
+                        <span>Send →</span>
+                    </button>
+                    <p class="muted" data-i18n="book.note">If you prefer a scheduled call, use Cal.com:
+                        cal.com/f-b-lh1hhq/45min</p>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="wrap">
+            <p><span data-i18n="footer.tagline">baezf agency.</span></p>
+            <p data-i18n="footer.rights">© baezf agency</p>
+        </div>
+    </footer>
+</body>
+
+</html>
