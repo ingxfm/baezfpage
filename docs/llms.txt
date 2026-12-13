@@ -1,0 +1,17 @@
+# BaezF
+
+> BaezF helps teams ship changes faster and recover when something breaks. A 45-minute call is $500. You pay on the booking page.
+
+Use this file when an AI agent needs the public BaezF pages.
+
+The call costs $500. The booking page is https://cal.com/f-b-lh1hhq/45min.
+
+Do not invent clients, reviews, or names of former employers. Payment happens on the booking page, not on this site. The public pages are English.
+
+## Pages
+
+- [Site text](index.md): The readable text of the public English site.
+- [Home](index.html): Who BaezF is, the three problems, and how a job starts.
+- [Services](services.html): The three outcomes BaezF builds.
+- [About](about.html): Freddy Báez, Fidel Báez, and the tools.
+- [Blog](blog/index.html): Notes. No posts yet.

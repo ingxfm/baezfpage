@@ -171,6 +171,15 @@ function book(lang, page) {
     </section>`;
 }
 
+function agentLinks(lang, page, robots) {
+  if (lang.id !== "en" || robots) return "";
+  const lines = [`  <link rel="describedby" href="${rel(page, "llms.txt")}">`];
+  if (page === "index.html") {
+    lines.push(`  <link rel="alternate" type="text/markdown" href="${rel(page, "index.md")}">`);
+  }
+  return `\n${lines.join("\n")}`;
+}
+
 function layout(lang, page, title, description, main, robots) {
   const robot = robots ? '\n  <meta name="robots" content="noindex">' : "";
   return `<!DOCTYPE html>
@@ -179,7 +188,7 @@ function layout(lang, page, title, description, main, robots) {
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>${t(title)}</title>
-  <meta name="description" content="${t(description)}">${robot}
+  <meta name="description" content="${t(description)}">${robot}${agentLinks(lang, page, robots)}
   <link rel="stylesheet" href="${rel(page, "assets/css/site.css")}">
   <script src="${rel(page, "assets/js/site.js")}" defer></script>
 </head>
@@ -331,6 +340,138 @@ function writePostsDir(lang) {
   writeFileSync(path.join(dir, ".gitkeep"), "");
 }
 
+function plain(text) {
+  return fill(text);
+}
+
+function titledBlocks(items) {
+  return items
+    .map((item) => `### ${plain(item.title)}\n\n${plain(item.body)}`)
+    .join("\n\n");
+}
+
+function writeAgentFiles() {
+  const copy = translations.en;
+  const problems = titledBlocks(copy.home.problems);
+  const offers = titledBlocks(copy.home.offers);
+  const steps = copy.home.steps.map((step, index) => `${index + 1}. ${plain(step)}`).join("\n");
+  const services = copy.services.items
+    .map((item) => `### ${plain(item.title)}\n\n${plain(item.body)}\n\n${plain(copy.services.doneLabel)} ${plain(item.done)}`)
+    .join("\n\n");
+  const freddyResults = copy.about.freddyResults.map((line) => `- ${plain(line)}`).join("\n");
+  const fidelResults = copy.about.secondResults.map((line) => `- ${plain(line)}`).join("\n");
+  const goals = copy.book.goals.map((goal) => `- ${plain(goal)}`).join("\n");
+  const tools = TOOLS.join(", ");
+  const index = `# ${config.company}
+
+> ${plain(copy.descriptions.home)}
+
+## Home
+
+${plain(copy.home.title)}
+
+${plain(copy.home.lead)}
+
+${plain(copy.home.help)}
+
+${plain(copy.home.world)}
+
+${plain(copy.home.worked)}
+
+## ${plain(copy.home.problemsTitle)}
+
+${problems}
+
+## ${plain(copy.home.offersTitle)}
+
+${offers}
+
+## ${plain(copy.home.stepsTitle)}
+
+${steps}
+
+## ${plain(copy.services.title)}
+
+${plain(copy.services.lead)}
+
+${services}
+
+${plain(copy.services.hire)}
+
+## ${plain(copy.titles.about).replace(` · ${config.company}`, "")}
+
+${plain(copy.about.greeting)}
+
+${copy.about.intro.map((line) => plain(line)).join("\n\n")}
+
+${plain(copy.about.companyYears)}
+
+### ${plain(copy.about.freddyName)}
+
+${plain(copy.about.freddyRole)}
+
+${plain(copy.about.freddyPlaces)}
+
+${freddyResults}
+
+${plain(copy.about.freddySpeaks)}
+
+### ${plain(copy.about.secondName)}
+
+${copy.about.secondParagraphs.map((line) => plain(line)).join("\n\n")}
+
+${fidelResults}
+
+${plain(copy.about.secondSpeaks)}
+
+## ${plain(copy.about.toolsTitle)}
+
+${tools}
+
+${plain(copy.about.toolsNote)}
+
+## ${plain(copy.about.whereTitle)}
+
+${plain(copy.about.world)}
+
+${plain(copy.about.calls)}
+
+${plain(copy.about.hiring)}
+
+## ${plain(copy.book.title)}
+
+${plain(copy.book.pay)}
+
+${plain(copy.book.legend)}
+
+${goals}
+
+${plain(copy.book.after)}
+
+Book at ${config.bookingUrl}.
+`;
+  const guide = `# ${config.company}
+
+> ${plain(copy.descriptions.home)} You pay on the booking page.
+
+Use this file when an AI agent needs the public BaezF pages.
+
+The call costs $${config.priceUsd}. The booking page is ${config.bookingUrl}.
+
+Do not invent clients, reviews, or names of former employers. Payment happens on the booking page, not on this site. The public pages are English.
+
+## Pages
+
+- [Site text](index.md): The readable text of the public English site.
+- [Home](index.html): Who BaezF is, the three problems, and how a job starts.
+- [Services](services.html): The three outcomes BaezF builds.
+- [About](about.html): Freddy Báez, Fidel Báez, and the tools.
+- [Blog](blog/index.html): Notes. No posts yet.
+`;
+  writeFileSync(path.join(docs, "index.md"), index);
+  writeFileSync(path.join(docs, "llms.txt"), guide);
+}
+
 for (const lang of langs) {
   const titles = lang.copy.titles;
   const descriptions = lang.copy.descriptions;
@@ -341,3 +482,5 @@ for (const lang of langs) {
   writePage(lang, "blog/template.html", titles.template, descriptions.template, templateMain(lang), true);
   writePostsDir(lang);
 }
+
+writeAgentFiles();

@@ -156,12 +156,32 @@ test("English home says who we are and where people have worked", () => {
   assert.doesNotMatch(about, /sales/i);
   assert.doesNotMatch(about, /mechatronics/i);
   assert.doesNotMatch(about, /15\+ years with production systems/);
-  assert.match(home, /Book a call · \$500/);
+  const { priceUsd } = readConfig();
+  assert.match(home, new RegExp(`Book a call · \\$${priceUsd}`));
   assert.doesNotMatch(home, /Book a 45-minute call · \$500/);
 });
 
+test("agent files follow site.config.json", () => {
+  const { priceUsd, bookingUrl } = readConfig();
+  const guide = readFileSync(path.join(docs, "llms.txt"), "utf8");
+  const page = readFileSync(path.join(docs, "index.md"), "utf8");
+  const booking = bookingUrl.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+  for (const text of [guide, page]) {
+    assert.match(text, new RegExp(String(priceUsd)));
+    assert.match(text, new RegExp(booking));
+    assert.doesNotMatch(text, /FTX/i);
+    assert.doesNotMatch(text, /Avalanche|bitFlyer|BuySell|Eaton|Kyndryl|Fujimaki|Xerox|IBM/);
+  }
+  assert.match(guide, /\[Site text\]\(index\.md\)/);
+  const home = readPage("index.html");
+  assert.match(home, /rel="describedby" href="llms\.txt"/);
+  assert.match(home, /rel="alternate" type="text\/markdown" href="index\.md"/);
+  assert.match(readPage("blog/index.html"), /rel="describedby" href="\.\.\/llms\.txt"/);
+  assert.doesNotMatch(readPage("es/index.html"), /llms\.txt/);
+});
+
 test("the public folder does not contain FTX", () => {
-  const textExt = new Set([".html", ".css", ".js", ".txt", ".svg", ".json"]);
+  const textExt = new Set([".html", ".css", ".js", ".txt", ".svg", ".json", ".md"]);
   for (const file of walkFiles(docs)) {
     if (!textExt.has(path.extname(file))) continue;
     const text = readFileSync(file, "utf8");
