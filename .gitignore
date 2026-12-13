@@ -7,3 +7,7 @@ docs/ja/
 CV_for_site.txt
 
 .DS_Store
+
+.idea/
+.cursor/
+.vscode/
