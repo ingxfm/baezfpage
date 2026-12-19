@@ -44,7 +44,7 @@ The servers, the settings, and the backups live in files: Terraform, Ansible, an
 
 ## How a job starts
 
-1. Book a 45-minute call. It costs $500. You pay when you pick the time.
+1. Diagnostic. It costs $500. You pay when you pick the time.
 2. You show us where it hurts: slow changes, a recovery that depends on one person, or a rebuild nobody has timed.
 3. We name the smallest change that makes shipping faster and recovery automatic.
 
@@ -122,7 +122,7 @@ We speak English, Spanish, or Japanese on calls.
 
 If you are hiring, this page is the short version.
 
-## Book a 45-minute call
+## Diagnostic
 
 The call costs $500. You pay on the booking page when you pick the time.
 

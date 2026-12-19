@@ -42,7 +42,8 @@ const langs = [
 function fill(text) {
   return text
     .replaceAll("{price}", String(config.priceUsd))
-    .replaceAll("{minutes}", String(config.minutes));
+    .replaceAll("{minutes}", String(config.minutes))
+    .replaceAll("{button}", String(config.buttonLabel));
 }
 
 function esc(text) {

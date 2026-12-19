@@ -156,9 +156,9 @@ test("English home says who we are and where people have worked", () => {
   assert.doesNotMatch(about, /sales/i);
   assert.doesNotMatch(about, /mechatronics/i);
   assert.doesNotMatch(about, /15\+ years with production systems/);
-  const { priceUsd } = readConfig();
-  assert.match(home, new RegExp(`Book a call · \\$${priceUsd}`));
-  assert.doesNotMatch(home, /Book a 45-minute call · \$500/);
+  const { priceUsd, buttonLabel } = readConfig();
+  assert.match(home, new RegExp(`${buttonLabel} · \\$${priceUsd}`));
+  assert.doesNotMatch(home, /Book a call/);
 });
 
 test("agent files follow site.config.json", () => {

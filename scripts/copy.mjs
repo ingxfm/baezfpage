@@ -58,7 +58,7 @@ export const translations = {
       ],
       stepsTitle: "How a job starts",
       steps: [
-        "Book a {minutes}-minute call. It costs ${price}. You pay when you pick the time.",
+        "{button}. It costs ${price}. You pay when you pick the time.",
         "You show us where it hurts: slow changes, a recovery that depends on one person, or a rebuild nobody has timed.",
         "We name the smallest change that makes shipping faster and recovery automatic.",
       ],
@@ -137,7 +137,7 @@ export const translations = {
       comment: "Copy this file to posts/your-title.html. Change the title, the date, and the paragraphs. Add a link to that file from index.html in this folder.",
     },
     book: {
-      title: "Book a {minutes}-minute call",
+      title: "{button}",
       pay: "The call costs ${price}. You pay on the booking page when you pick the time.",
       legend: "What would you like to accomplish?",
       goals: [
@@ -146,7 +146,7 @@ export const translations = {
         "Improve the time for a full rebuild (migration)",
       ],
       after: "Then we discuss your situation and craft a plan. You can hire us to build any of these, and to keep them running.",
-      button: "Book a call · ${price}",
+      button: "{button} · ${price}",
     },
   },
   es: {
